@@ -1,0 +1,42 @@
+# Source control
+.git/
+.gitignore
+
+# Testing
+test/
+tests/
+*.test.js
+*.spec.js
+coverage/
+.nyc_output/
+
+# Development
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Documentation (keep README, LICENSE, CHANGELOG only)
+docs/
+examples/
+CONTRIBUTING.md
+PACKAGE_SIZE.md
+*.html
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.log
+
+# Backup files
+*.backup
+
+# Reports
+report.*

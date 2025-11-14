@@ -1,0 +1,24 @@
+lockfileVersion: "6.0"
+
+dependencies:
+  old-package:
+    specifier: ^1.0.0
+    version: 1.0.0
+  react:
+    specifier: ^18.0.0
+    version: 18.2.0
+
+packages:
+  /old-package@1.0.0:
+    resolution: { integrity: sha512-test }
+    dependencies:
+      react: 17.0.2
+    dev: false
+
+  /react@17.0.2:
+    resolution: { integrity: sha512-test17 }
+    dev: false
+
+  /react@18.2.0:
+    resolution: { integrity: sha512-test18 }
+    dev: false
